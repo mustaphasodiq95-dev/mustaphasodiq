@@ -8,7 +8,7 @@ I have included in this portfolio different projects that reflects my data analy
 
 Apart from my technical skill, i have the natural instinct of asking valuable question and investigative abilities. I am able to approach datasets with a curious mindset and identify patterns and trends to make meaningful decisions
 
-View my CV: [**View My CV / Resume**](SODIQ MUSTAPHA Data_CV.pdf)
+View my CV: [**View My CV / Resume**](SODIQ_MUSTAPHA_Data_CV.pdf)
 
 **Table of Contents
 * [Featured Projects](#-featured-projects)
