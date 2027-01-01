@@ -29,6 +29,7 @@ Analysed fitness-tracking data to explore daily activity patterns, sedentary beh
 A Python web scraping project that extracts and analyses career goal statistics of footballers from Wikipedia using Requests, BeautifulSoup and Pandas. 
 
 **Focus:** Includes data cleaning, exploratory analysis and visualisations of players' career goals and scoring records.
+
 [View Repository](https://github.com/mustaphasodiq95-dev/Football-Statistics-Web-Scraping)
 
 ### 3. Restaurant SQL Analysis
