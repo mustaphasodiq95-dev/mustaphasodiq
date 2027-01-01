@@ -25,7 +25,13 @@ Analysed fitness-tracking data to explore daily activity patterns, sedentary beh
 
 [View Repository](https://github.com/mustaphasodiq95-dev/Bellabeat-activity-analysis)
 
-### 2. Restaurant SQL Analysis
+### 2. Web Scrapping with Python
+A Python web scraping project that extracts and analyses career goal statistics of footballers from Wikipedia using Requests, BeautifulSoup and Pandas. 
+
+**Focus:** Includes data cleaning, exploratory analysis and visualisations of players' career goals and scoring records.
+[View Repository](https://github.com/mustaphasodiq95-dev/Football-Statistics-Web-Scraping)
+
+### 3. Restaurant SQL Analysis
 
 Used SQL to investigate restaurant sales, menu performance, revenue patterns, and potential operational improvements.
 
@@ -33,7 +39,7 @@ Used SQL to investigate restaurant sales, menu performance, revenue patterns, an
 
 [View Repository](https://github.com/mustaphasodiq95-dev/Restaurant_Analysis)
 
-### 3. SQL Data Engineering & Analytics Projects
+### 4. SQL Data Engineering & Analytics Projects
 
 Working with SQL-based analytical workflows, data transformations, and data warehouse concepts.
 
